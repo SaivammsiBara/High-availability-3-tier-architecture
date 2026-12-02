@@ -1,13 +1,21 @@
+
 {
-  "name": "cc-2",
+  "name": "baraluxe",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Three-tier e-commerce application built with Node.js, Express and AWS RDS",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "aws",
+    "nodejs",
+    "express",
+    "mysql",
+    "three-tier-architecture",
+    "auto-scaling"
+  ],
+  "author": "SaivammsiBara",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
